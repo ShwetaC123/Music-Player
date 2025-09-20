@@ -1,0 +1,80 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/gradient_background"
+    android:padding="20dp">
+
+
+    <ImageView
+        android:id="@+id/songCover"
+        android:layout_width="263dp"
+        android:layout_height="314dp"
+        android:layout_marginBottom="20dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/default_cover" />
+
+    <TextView
+        android:id="@+id/songTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Song Title"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="20dp"
+        android:padding="10dp"/>
+
+    <LinearLayout
+        android:layout_width="271dp"
+        android:layout_height="109dp"
+        android:layout_alignParentBottom="true"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:padding="10dp">
+
+        <ImageButton
+            android:id="@+id/btnPrevious"
+            android:layout_width="46dp"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:contentDescription="Previous"
+            android:src="@android:drawable/ic_media_previous" />
+
+        <ImageButton
+            android:id="@+id/btnPlay"
+            android:layout_width="43dp"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:contentDescription="Play"
+            android:src="@android:drawable/ic_media_play" />
+
+        <ImageButton
+            android:id="@+id/btnPause"
+            android:layout_width="44dp"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:contentDescription="Pause"
+            android:src="@android:drawable/ic_media_pause" />
+
+        <ImageButton
+            android:id="@+id/btnNext"
+            android:layout_width="45dp"
+            android:layout_height="wrap_content"
+            android:background="@null"
+            android:contentDescription="Next Song"
+            android:src="@android:drawable/ic_media_next" />
+
+<!--        <ImageButton-->
+<!--            android:id="@+id/btnStop"-->
+<!--            android:layout_width="42dp"-->
+<!--            android:layout_height="wrap_content"-->
+<!--            android:background="@null"-->
+<!--            android:contentDescription="Stop"-->
+<!--            android:src="@android:drawable/ic_delete" />-->
+
+
+    </LinearLayout>
+
+
+</LinearLayout>
